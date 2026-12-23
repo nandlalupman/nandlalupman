@@ -4,6 +4,12 @@ I build responsive websites with **React** and **JavaScript**. I use **Python** 
 
 [**Portfolio**](https://nandlalupman.github.io) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/nandlal-upman-623b4032b) &nbsp; · &nbsp; [**LeetCode**](https://leetcode.com/u/nandlalupman/)
 
+## ⚡ LeetCode
+
+[![LeetCode — Explore my profile](https://img.shields.io/badge/LEETCODE-EXPLORE%20MY%20PROFILE-f2c94c?style=for-the-badge&logo=leetcode&logoColor=f2c94c&labelColor=202124)](https://leetcode.com/u/nandlalupman/)
+
+[![LeetCode stats](https://leetcard.jacoblin.cool/nandlalupman?theme=dark)](https://leetcode.com/u/nandlalupman/)
+
 ## Featured work
 
 - [**BTechHelpline**](https://github.com/nandlalupman/btechhelpline)
