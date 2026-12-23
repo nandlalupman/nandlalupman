@@ -2,7 +2,7 @@
 
 I build responsive websites with **React** and **JavaScript**. I use **Python** to explore AI, machine learning, and data science.
 
-[**Portfolio**](https://nandlalupman.github.io) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/nandlal-upman-623b4032b)
+[**Portfolio**](https://nandlalupman.github.io) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/nandlal-upman-623b4032b) &nbsp; · &nbsp; [**LeetCode**](https://leetcode.com/u/nandlalupman/)
 
 ## Featured work
 
