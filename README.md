@@ -1,16 +1,15 @@
-## Hi there 👋
+<img src="./profile-snake.gif" width="100%" alt="Nandlal Upman — a pixel snake chasing golden stars">
 
-<!--
-**nandlalupman/nandlalupman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build responsive websites with **React** and **JavaScript**. I use **Python** to explore AI, machine learning, and data science.
 
-Here are some ideas to get you started:
+[**Portfolio**](https://nandlalupman.github.io) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/nandlal-upman-623b4032b)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+- [**BTechHelpline**](https://github.com/nandlalupman/btechhelpline)
+- [**College Placement Prediction**](https://github.com/nandlalupman/college-placement-prediction)
+
+<p align="center">
+  <img src="./profile-breakout.gif" width="49%" alt="Pixel paddle bouncing a ball into golden bricks">
+  <img src="./profile-orbit.gif" width="49%" alt="Pixel spaceship flying past a ringed planet">
+</p>
